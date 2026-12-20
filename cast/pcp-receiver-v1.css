@@ -1,0 +1,18 @@
+/* Perfect Chicken Player — Google Cast Styled Media Receiver skin.
+   Leave Google's media layout and album artwork unchanged. */
+.logo {
+  background-image: url("https://pinkchicken.dev/assets/perfect-chicken-player.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.progressBar {
+  background-color: #ff8dbf;
+}
+
+.watermark {
+  background-image: url("https://pinkchicken.dev/assets/perfect-chicken-player.png");
+  background-repeat: no-repeat;
+  background-size: 57px 57px;
+}
