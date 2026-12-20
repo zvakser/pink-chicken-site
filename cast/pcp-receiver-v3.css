@@ -1,0 +1,23 @@
+/* Perfect Chicken Player: preserve Google's audio layout and track art. */
+.logo {
+  background-image: url("https://pinkchicken.dev/cast/pcp-vinyl-grooved.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.progressBar {
+  background-color: #ff8dbf;
+}
+.watermark {
+  background-image: url("https://pinkchicken.dev/cast/pcp-vinyl-grooved.svg");
+  background-repeat: no-repeat;
+  background-size: 57px 57px;
+}
+/* Web Receiver player hooks, when exposed by the receiver. */
+cast-media-player {
+  --progress-color: #ff8dbf;
+  --watermark-image: url("https://pinkchicken.dev/cast/pcp-vinyl-grooved.svg");
+  --watermark-position: bottom right;
+  --watermark-repeat: no-repeat;
+  --watermark-size: 57px 57px;
+}
