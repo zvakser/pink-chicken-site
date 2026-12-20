@@ -1,0 +1,17 @@
+/* Perfect Chicken Player: vinyl on the splash, receiver name during music playback. */
+.splash {
+  background-image: url("https://pinkchicken.dev/cast/pcp-vinyl-grooved.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.progressBar {
+  background-color: #ff8dbf;
+}
+/* Leave the playback logo and watermark unset so the receiver can use its name. */
+cast-media-player {
+  --splash-image: url("https://pinkchicken.dev/cast/pcp-vinyl-grooved.svg");
+  --splash-repeat: no-repeat;
+  --splash-size: contain;
+  --progress-color: #ff8dbf;
+}
